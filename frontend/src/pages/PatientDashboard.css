@@ -1,0 +1,60 @@
+
+
+@media (max-width: 768px) {
+  
+
+  .doctor-dashboard, .patient-dashboard {
+    padding: 10px 15px;
+  }
+
+
+  .hero-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  
+  .hero-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero-actions button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  form input, form select, form textarea {
+    width: 100% !important;
+    margin-bottom: 12px;
+  }
+  .form-buttons {
+    display: flex;
+    flex-direction: column;
+  }
+  .form-buttons button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  
+  .card {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  table {
+    display: block;
+    overflow-x: auto; 
+    white-space: nowrap;
+  }
+  th, td {
+    padding: 10px;
+  }
+}
