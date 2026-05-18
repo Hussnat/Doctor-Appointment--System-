@@ -34,5 +34,6 @@ app.get('/', (req, res) => {
   res.send('Doctor Appointment Backend is Running...');
 });
 
-const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Server running on portt ${PORT}`));
+// const PORT = process.env.PORT || 5000;
+// app.listen(PORT, () => console.log(`Server running on portt ${PORT}`));
+module.exports=app;
