@@ -1,7 +1,7 @@
 import axios from "axios";
 
  const api = axios.create({
-  baseURL: "http://localhost:5000/api",
+baseURL: "https://doctor-appointment-system-theta-five.vercel.app/api",
 });
 
 // Add Authorization header automatically
